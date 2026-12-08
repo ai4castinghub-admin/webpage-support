@@ -1,21 +1,51 @@
-generated_at: '2026-09-07T16:47:08Z'
+generated_at: '2026-12-08T02:41:03Z'
 items:
-- id: 8c5cdeb699b322aa
-  source_id: phac-media-room
+- id: 415fd4e019600c73
+  source_id: phac-public-health-updates
   source: Public Health Agency of Canada
-  title: Government of Canada extends temporary border measures in response to Ebola
-    disease outbreak
-  url: https://www.canada.ca/en/public-health/news/2026/08/government-of-canada-extends-temporary-border-measures-in-response-to-ebola-disease-outbreak.html
-  published_at: '2026-08-28T13:42:44Z'
-  selected: true
-  expires_at: '2026-09-14T18:20:55Z'
+  title: Health Promotion and Chronic Disease Prevention in Canada, Vol 46, No 11/12,
+    November/December 2026
+  url: https://www.canada.ca/en/public-health/services/reports-publications/health-promotion-chronic-disease-prevention-canada-research-policy-practice/vol-46-no-11-12-2026.html
+  published_at: '2026-12-07T14:54:20Z'
+  selected: false
+  expires_at: '2026-12-22T02:41:03Z'
   evergreen: false
-- id: 1e6bb9d9f72f24f7
+- id: 49862494207f1767
+  source_id: cbc-health
+  source: CBC News
+  title: 'Cough, aches, runny nose: What''s likely behind the ''mystery illness''
+    of 2026'
+  url: https://www.cbc.ca/news/health/mystery-illness-respiratory-flu-cold-covid-19-9.7448762?cmp=rss
+  published_at: '2026-12-05T00:55:17Z'
+  selected: false
+  expires_at: '2026-12-22T02:41:03Z'
+  evergreen: false
+- id: 13666b7131f74a46
+  source_id: cbc-health
+  source: CBC News
+  title: What to know about PJ.2.1, the variant some media outlets call 'Canadian
+    COVID'
+  url: https://www.cbc.ca/news/health/pj-2-1-canadian-covid-new-variant-9.7447238?cmp=rss
+  published_at: '2026-12-04T00:00:00Z'
+  selected: false
+  expires_at: '2026-12-22T02:41:03Z'
+  evergreen: false
+- id: 0a490d47ef8c9913
+  source_id: pho-news
+  source: Public Health Ontario
+  title: 'Avoid testing delays: Your guide to submitting specimens to PHO'
+  url: https://www.publichealthontario.ca/en/About/News/2026/12/Laboratory-Services-Update
+  published_at: '2026-12-03T00:00:00Z'
+  selected: false
+  expires_at: '2026-12-22T02:41:03Z'
+  evergreen: false
+- id: 514a43f841822859
   source_id: phac-media-room
   source: Public Health Agency of Canada
-  title: Message from the Minister of Health – Cancer Awareness Month
-  url: https://www.canada.ca/en/public-health/news/2026/08/message-from-the-minister-of-health--cancer-awareness-month.html
-  published_at: '2026-08-31T17:38:16Z'
-  selected: true
-  expires_at: '2026-09-21T16:47:08Z'
+  title: Message from the Minister of Health and the Minister of Indigenous Services
+    on World AIDS Day and Indigenous Peoples and HIV/AIDS Awareness Week
+  url: https://www.canada.ca/en/public-health/news/2026/11/message-from-the-minister-of-health-and-the-minister-of-indigenous-services-on-world-aids-day-and-indigenous-peoples-and-hivaids-awareness-week.html
+  published_at: '2026-12-01T15:00:25Z'
+  selected: false
+  expires_at: '2026-12-22T02:41:03Z'
   evergreen: false
