@@ -1,21 +1,58 @@
-generated_at: '2026-09-07T16:47:08Z'
+generated_at: '2026-12-15T10:24:06Z'
 items:
-- id: 8c5cdeb699b322aa
+- id: 38e181d401c7d4aa
   source_id: phac-media-room
   source: Public Health Agency of Canada
-  title: Government of Canada extends temporary border measures in response to Ebola
-    disease outbreak
-  url: https://www.canada.ca/en/public-health/news/2026/08/government-of-canada-extends-temporary-border-measures-in-response-to-ebola-disease-outbreak.html
-  published_at: '2026-08-28T13:42:44Z'
-  selected: true
-  expires_at: '2026-09-14T18:20:55Z'
+  title: Government of Canada strengthens mental health supports for young Canadians
+  url: https://www.canada.ca/en/public-health/news/2026/12/government-of-canada-strengthens-mental-health-supports-for-young-canadians.html
+  published_at: '2026-12-14T16:40:47Z'
+  selected: false
+  expires_at: '2026-12-29T10:24:06Z'
   evergreen: false
-- id: 1e6bb9d9f72f24f7
+- id: f73585c3c1d5689d
   source_id: phac-media-room
   source: Public Health Agency of Canada
-  title: Message from the Minister of Health – Cancer Awareness Month
-  url: https://www.canada.ca/en/public-health/news/2026/08/message-from-the-minister-of-health--cancer-awareness-month.html
-  published_at: '2026-08-31T17:38:16Z'
-  selected: true
-  expires_at: '2026-09-21T16:47:08Z'
+  title: Government of Canada supports positive mental among children and youth
+  url: https://www.canada.ca/en/public-health/news/2026/12/government-of-canada-supports-positive-mental-among-children-and-youth.html
+  published_at: '2026-12-14T16:40:47Z'
+  selected: false
+  expires_at: '2026-12-29T10:24:06Z'
+  evergreen: false
+- id: 77cfc4921ba0e779
+  source_id: pho-news
+  source: Public Health Ontario
+  title: PHO Connections – December 2026
+  url: https://www.publichealthontario.ca/en/About/News/2026/12/PHO-Connections-December-2026
+  published_at: '2026-12-14T00:00:00Z'
+  selected: false
+  expires_at: '2026-12-29T10:24:06Z'
+  evergreen: false
+- id: d843df06fae4f0f9
+  source_id: cbc-health
+  source: CBC News
+  title: National menopause medication shortage leaves Manitoba patients counting
+    patches, seeking alternatives
+  url: https://www.cbc.ca/news/canada/manitoba/menopause-medication-shortage-9.7455980?cmp=rss
+  published_at: '2026-12-13T11:00:00Z'
+  selected: false
+  expires_at: '2026-12-29T10:24:06Z'
+  evergreen: false
+- id: e20ca253aecee22e
+  source_id: cbc-health
+  source: CBC News
+  title: 5 years after H5N1 bird flu hit Canada, scientists warn killer virus is here
+    to stay
+  url: https://www.cbc.ca/news/health/avian-flu-5-years-in-canada-9.7454897?cmp=rss
+  published_at: '2026-12-12T09:00:00Z'
+  selected: false
+  expires_at: '2026-12-29T10:24:06Z'
+  evergreen: false
+- id: bf1404a98a4d8df2
+  source_id: phac-media-room
+  source: Public Health Agency of Canada
+  title: Government of Canada to announce funding for mental health projects
+  url: https://www.canada.ca/en/public-health/news/2026/12/government-of-canada-to-announce-funding-for-mental-health-projects.html
+  published_at: '2026-12-11T19:00:03Z'
+  selected: false
+  expires_at: '2026-12-29T10:24:06Z'
   evergreen: false
