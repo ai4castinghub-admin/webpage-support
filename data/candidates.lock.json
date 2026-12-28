@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-09-07T16:47:08Z",
+  "generated_at": "2026-12-28T23:05:14Z",
   "items": [
     {
-      "id": "8c5cdeb699b322aa",
-      "source_id": "phac-media-room",
-      "source": "Public Health Agency of Canada",
-      "url": "https://www.canada.ca/en/public-health/news/2026/08/government-of-canada-extends-temporary-border-measures-in-response-to-ebola-disease-outbreak.html",
-      "published_at": "2026-08-28T13:42:44Z"
+      "id": "e850ea2fbff7acc1",
+      "source_id": "cbc-health",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/player/play/9.7454145?cmp=rss",
+      "published_at": "2026-12-27T13:00:00Z"
     },
     {
-      "id": "1e6bb9d9f72f24f7",
-      "source_id": "phac-media-room",
-      "source": "Public Health Agency of Canada",
-      "url": "https://www.canada.ca/en/public-health/news/2026/08/message-from-the-minister-of-health--cancer-awareness-month.html",
-      "published_at": "2026-08-31T17:38:16Z"
+      "id": "6a5e9783d91ef2a0",
+      "source_id": "cbc-health",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/health/christmas-holidays-flu-covid-19-hospitalizations-9.7471871?cmp=rss",
+      "published_at": "2026-12-23T19:10:38Z"
     }
   ]
 }
