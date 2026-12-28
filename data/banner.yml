@@ -1,21 +1,21 @@
-generated_at: '2026-09-07T16:47:08Z'
+generated_at: '2026-12-28T23:05:14Z'
 items:
-- id: 8c5cdeb699b322aa
-  source_id: phac-media-room
-  source: Public Health Agency of Canada
-  title: Government of Canada extends temporary border measures in response to Ebola
-    disease outbreak
-  url: https://www.canada.ca/en/public-health/news/2026/08/government-of-canada-extends-temporary-border-measures-in-response-to-ebola-disease-outbreak.html
-  published_at: '2026-08-28T13:42:44Z'
-  selected: true
-  expires_at: '2026-09-14T18:20:55Z'
+- id: e850ea2fbff7acc1
+  source_id: cbc-health
+  source: CBC News
+  title: This Montreal lab is preparing Canada for the next pandemic
+  url: https://www.cbc.ca/player/play/9.7454145?cmp=rss
+  published_at: '2026-12-27T13:00:00Z'
+  selected: false
+  expires_at: '2027-01-11T23:05:14Z'
   evergreen: false
-- id: 1e6bb9d9f72f24f7
-  source_id: phac-media-room
-  source: Public Health Agency of Canada
-  title: Message from the Minister of Health – Cancer Awareness Month
-  url: https://www.canada.ca/en/public-health/news/2026/08/message-from-the-minister-of-health--cancer-awareness-month.html
-  published_at: '2026-08-31T17:38:16Z'
-  selected: true
-  expires_at: '2026-09-21T16:47:08Z'
+- id: 6a5e9783d91ef2a0
+  source_id: cbc-health
+  source: CBC News
+  title: Flu, COVID-19 may be unwelcome guests at holiday gatherings. Will hospitals
+    feel a Christmas crunch?
+  url: https://www.cbc.ca/news/health/christmas-holidays-flu-covid-19-hospitalizations-9.7471871?cmp=rss
+  published_at: '2026-12-23T19:10:38Z'
+  selected: false
+  expires_at: '2027-01-11T23:05:14Z'
   evergreen: false
